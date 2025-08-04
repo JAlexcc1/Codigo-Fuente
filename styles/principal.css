@@ -1,0 +1,391 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+/*barra navegador*/
+nav{
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 50px;
+}
+nav>a{
+    text-decoration: none;
+    color: azure;
+    font-weight: bold; 
+}
+menu{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    text-align: center;
+    gap: 20px;
+}
+menu>li>a{
+    text-decoration: none;
+    color: azure;
+}
+
+#buscador>input{
+    padding: 10px;
+    border-radius: 5px;
+    height: 30px;
+}
+#buscador>a>img{
+    height: 20px;
+    width: 20px;
+    position:relative;
+    left: -25px;
+    top: 5px;
+}
+#leftside >a> img{
+    height: 20px;
+    width: 20px;
+}
+/*hader*/
+.carousel {
+  position: relative;
+  width: 100%;
+  max-height: 400px;
+  overflow: hidden;
+  margin: 40px 0;
+}
+
+.slides {
+  display: flex;
+  transition: transform 0.5s ease-in-out;
+  width: 100%;
+}
+
+.slide {
+  width: 100%;
+  display: none;
+}
+
+.slide.active {
+  display: block;
+}
+
+.dots {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.dot {
+  width: 30px;
+  height: 30px;
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+
+.dot.active {
+  background-color: #333; /* gris más oscuro */
+}
+
+
+/*main*/
+main{
+    width: auto;
+    height: auto;
+
+   display: block;
+}
+
+
+
+.contenedor_productos{
+    width: 900px;
+    height: auto;
+    background-image: linear-gradient(#D2A7A1,#FBD1D2);
+    margin: auto;
+    justify-content: space-between;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.contenedor_productos #ver_productos{
+    width: 350px;
+    margin: auto;
+    background-color: #db4444;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 5px;
+    
+}
+
+.contenedor_productos #productos{ 
+    width: 900px;
+    height: 600px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px;  
+    
+}
+.contenedor_productos #productos > div{
+    width: 200px;
+    height: 200px;
+
+}
+.contenedor_productos #productos> div >img{
+  width: 100%;
+  height: 100%; 
+}
+span {
+  color: rgb(236, 205, 27); 
+  font-size: 16px; 
+  text-shadow: 1px 1px 2px rgb(57, 53, 53)
+}
+
+
+
+.precio{
+    margin-top: 5px;
+}
+
+.contenedor_acc{
+    width: 900px;
+    height: 500px;
+    margin: auto;
+    background-image: linear-gradient(#8b1275,#ffffff);
+    margin-bottom: 50px;
+
+}
+.contenedor_acc > h1{
+    padding: 30px 0px 0px 30px;
+    width: 200px;
+   
+    color: white;   
+}
+
+.contenedor_acc #accesorios{
+    width: 900px;
+    height: 500px;
+    margin: auto;
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+#accesorios > div {
+    width: 200px;
+    height: 200px;
+
+}
+#accesorios > div img{
+  width: 100%;
+  height: 100%;
+}
+
+.contenedor_regalo{
+    width: 900px;
+    height: 400px;
+    background-color: rgb(25, 81, 62);
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 100px;
+}
+
+.contenedor_regalo #campaña{
+    width: 400px;
+    height: 400px;
+    border: 1px solid black;
+    margin-right: 40px;
+    
+}
+
+.contenedor_regalo{
+    background-color: black;
+}
+
+.contenedor-servicio{
+    width: 900px;
+    height: 300px;
+    margin: auto;
+
+}
+.contenedor-servicio #cont_icono #icono > img{
+  padding-top: 15px;
+  padding-left: 15px;
+  color: white;
+}
+
+
+.contenedor-servicio #cont_icono {
+   height: 140px;
+   display: flex;
+   justify-content: center; 
+   align-items: center;    
+   justify-content: space-around;
+}
+.contenedor-servicio #cont_icono #icono{
+    width: 80px;
+    height: 80px;
+    background-color: black;
+    border-radius: 100px;
+    border: 10px solid #c1c0c1;
+    
+}
+
+.contenedor-servicio #cont-text{
+    display: flex;
+    justify-content: space-around;
+
+}
+.contenedor-servicio #cont-text > div >h3{
+    text-align: center;
+}
+.contenedor-servicio #cont-text > div >p{
+    text-align: center;
+    font-size: 13px;
+}
+
+footer {
+  margin: 0;
+  background-color: #000;
+  color: #fff;
+  padding: 40px 20px;
+}
+.footer-container {
+  display: flex;
+  max-width: 1300px;
+  margin: auto;
+  justify-content: space-between;
+}
+.footer-section {
+  flex: 1 1 200px;
+  margin: 20px;
+}
+.footer-section h4 {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+.footer-section ul li a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+}
+.footer-section ul li a:hover {
+  color: #fff;
+}
+.footer-section input[type="email"] {
+  padding: 8px;
+  width: 80%;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+.footer-section button {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background-color: #fff;
+  border-radius: 12px;
+  cursor: pointer;
+}
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  font-size: 14px;
+  color: #aaa;
+}
+.social-icons {
+ 
+  gap: 10px;
+  margin-top: 15px;
+}
+.social-icons img {
+  width: 24px;
+  height: 24px;
+  filter: brightness(0) invert(1);
+}
+.app-buttons img {
+  
+  height: 40px;
+  margin: 5px 0;
+}
+.logotienda {color: #000;}
+
+.aquiestaloquefaltabahector {
+  background-color: #fff;
+  padding: 40px 20px;
+  max-width: 400px;
+  margin: 40px auto;
+  border-radius: 8px;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.aquiestaloquefaltabahector h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.aquiestaloquefaltabahector p {
+  font-size: 16px;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+.aquiestaloquefaltabahector input[type="email"],
+.aquiestaloquefaltabahector input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  font-size: 16px;
+  outline: none;
+  background: transparent;
+}
+
+.btn-cargar {
+  background-color: #ff0202;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-cargar:hover {
+  background-color: #c73232;
+}
+
+.form-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.olvide-contrasena {
+  font-size: 14px;
+  color: #d94141;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+.olvide-contrasena:hover {
+  text-decoration: underline;
+}

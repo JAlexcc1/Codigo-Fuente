@@ -1,0 +1,524 @@
+/* ===================== 🔹 RESET GENERAL 🔹 ===================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* ===================== 🔹 ESTILOS GENERALES 🔹 ===================== */
+body {
+    background-color: #ffffff;
+    color: #333;
+}
+
+/* ===================== 🔹 ENCABEZADO 🔹 ===================== */
+/*barra navegador*/
+nav{
+    background-color: black;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 50px;
+}
+nav>a{
+    text-decoration: none;
+    color: azure;
+    font-weight: bold; 
+}
+menu{
+    display: flex;
+    list-style: none;
+    justify-content: space-between;
+    text-align: center;
+    gap: 20px;
+}
+menu>li>a{
+    text-decoration: none;
+    color: azure;
+}
+
+#buscador>input{
+    padding: 10px;
+    border-radius: 5px;
+    height: 30px;
+}
+#buscador>a>img{
+    height: 20px;
+    width: 20px;
+    position:relative;
+    left: -25px;
+    top: 5px;
+}
+#leftside >a> img{
+    height: 20px;
+    width: 20px;
+}
+
+/* ===================== 🔹 BANNER PRINCIPAL 🔹 ===================== */
+.banner {
+    position: relative;
+    width: 100%;
+    height: auto;
+}
+
+.banner img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+.banner-texto {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    width: 90%;
+}
+.banner-texto h1 {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.banner-texto p {
+    font-size: 16px;
+    margin-top: 10px;
+}
+
+/* =====================  BOTONES GENERALES ===================== */
+.boton-contacto, .boton-general {
+    display: inline-block;
+    background: #ffcc00;
+    color: black;
+    padding: 12px 24px;
+    font-weight: bold;
+    border-radius: 20px;
+    text-decoration: none;
+    transition: background 0.3s, transform 0.2s;
+}
+
+.boton-contacto:hover, .boton-general:hover {
+    background: #e0b700;
+    transform: scale(1.05);
+}
+
+/* ===================== SECCIÓN DE PLANES DE SOPORTE  ===================== */
+.planes-soporte {
+    background: #ffcc00;
+    padding: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.contenido {
+    display: flex;
+    flex-direction: column;
+    max-width: 70%;
+}
+
+.titulo {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.descripcion {
+    font-size: 16px;
+}
+
+
+.boton-mensaje {
+    background: black;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    border-radius: 20px;
+    transition: background 0.3s;
+}
+
+.boton-mensaje:hover {
+    background: #333;
+}
+
+/* ===================== SECCIÓN DE SERVICIOS  ===================== */
+.servicios {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.linea {
+    width: 50px;
+    height: 3px;
+    background-color: #0099ff;
+    margin: 10px auto 30px;
+}
+
+.lista-servicios {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);  
+    gap: 40px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.servicio {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px; 
+    text-align: left;
+}
+
+.servicio i {
+    font-size: 2rem;
+    transition: transform 0.3s ease-in-out;
+    color: #0099ff;
+}
+.servicio:hover i {
+    transform: scale(1.2);
+}
+
+.servicio-texto {
+    display: flex;
+    flex-direction: column;
+}
+
+.servicio h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+
+.servicio p {
+    font-size: 14px;
+    color: #666;
+    margin: 0;
+}
+
+.servicio a {
+    color: black;
+    font-weight: bold;
+    text-decoration: none;
+    transition: color 0.3s ease-in-out;
+}
+.servicio a:hover {
+    color: rgb(48, 146, 238);
+}
+/* ===================== 🔹 BOTÓN "VER TODOS LOS SERVICIOS" 🔹 ===================== */
+.boton-servicios {
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+    padding: 12px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    background: #0099ff;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: 0.3s;
+    text-transform: uppercase;
+}
+
+.boton-servicios:hover {
+    background: #007acc;
+}
+/* ===================== SECCIÓN "¿POR QUÉ ELEGIRNOS?" ===================== */
+.contenido {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap; /* Evita que los elementos se vayan abajo */
+    gap: 20px; /* Reduce el espacio entre el texto y la imagen */
+    max-width: 1200px;
+    margin: auto; /* Centrar el contenido */
+}
+
+.texto {
+    flex: 1;
+    min-width: 40%; /* Para que no se haga demasiado ancho */
+}
+
+.imagen {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+    min-width: 40%; 
+}
+
+.imagen img {
+    max-width: 100%; 
+    height: auto;
+    border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+    .contenido {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .imagen {
+        justify-content: center;
+        width: 100%;
+    }
+
+    .texto, .imagen {
+        min-width: 100%;
+    }
+}
+
+
+.valores {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 50px 10%;
+    background-color: #fff;
+}
+
+.valor {
+    flex: 1;
+    text-align: center;
+    padding: 30px;
+    border-radius: 10px;
+    background: #f2f2f2;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.valor:hover {
+    transform: translateY(-5px);
+}
+
+.valor i {
+    font-size: 40px;
+    margin-bottom: 15px;
+    padding: 20px;
+    border-radius: 50%;
+    background: #fff;
+}
+
+/* <!-- ===================== Sección de valores y pilares de servicio ===================== --> */
+.valores-servicio {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 20px;
+    padding: 50px 5%;
+    background-color: #fff;
+    flex-wrap: nowrap; 
+}
+
+.valor {
+    flex: 1;
+    max-width: 250px; 
+    text-align: center;
+    padding: 30px;
+    border-radius: 10px;
+    background: #f2f2f2;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+}
+
+.valor:hover {
+    transform: translateY(-5px);
+}
+
+.valor i {
+    font-size: 40px;
+    margin-bottom: 15px;
+    padding: 20px;
+    border-radius: 50%;
+    background: #fff;
+}
+
+.valor:nth-child(1) i {
+    color: #007bff;
+    background: #cce5ff;
+}
+
+.valor:nth-child(2) i {
+    color: #333;
+    background: #ddd;
+}
+
+.valor:nth-child(3) i {
+    color: #6a0dad;
+    background: #e0c3fc;
+}
+
+.valor:nth-child(4) i {
+    color: #e63946;
+    background: #ffcccc;
+}
+
+.valor h3 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #333;
+    font-weight: bold;
+}
+
+.valor p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.6;
+}
+@media (max-width: 768px) {
+    .valores-servicio {
+        flex-wrap: wrap;
+    }
+}
+/*footer*/
+
+footer {
+  margin: 0;
+  background-color: #000;
+  color: #fff;
+  padding: 40px 20px;
+}
+.footer-container {
+  display: flex;
+  max-width: 1300px;
+  margin: auto;
+  justify-content: space-between;
+}
+.footer-section {
+  flex: 1 1 200px;
+  margin: 20px;
+}
+.footer-section h4 {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.footer-section ul li {
+  margin-bottom: 10px;
+}
+.footer-section ul li a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 14px;
+}
+.footer-section ul li a:hover {
+  color: #fff;
+}
+.footer-section input[type="email"] {
+  padding: 8px;
+  width: 80%;
+  margin-top: 10px;
+  border-radius: 10px;
+}
+.footer-section button {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background-color: #fff;
+  border-radius: 12px;
+  cursor: pointer;
+}
+.footer-bottom {
+  text-align: center;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  font-size: 14px;
+  color: #aaa;
+}
+.social-icons {
+ 
+  gap: 10px;
+  margin-top: 15px;
+}
+.social-icons img {
+  width: 24px;
+  height: 24px;
+  filter: brightness(0) invert(1);
+}
+.app-buttons img {
+  
+  height: 40px;
+  margin: 5px 0;
+}
+.logotienda {color: #000;}
+
+.aquiestaloquefaltabahector {
+  background-color: #fff;
+  padding: 40px 20px;
+  max-width: 400px;
+  margin: 40px auto;
+  border-radius: 8px;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.aquiestaloquefaltabahector h1 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.aquiestaloquefaltabahector p {
+  font-size: 16px;
+  color: #444;
+  margin-bottom: 30px;
+}
+
+.aquiestaloquefaltabahector input[type="email"],
+.aquiestaloquefaltabahector input[type="password"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  font-size: 16px;
+  outline: none;
+  background: transparent;
+}
+
+.btn-cargar {
+  background-color: #ff0202;
+  color: white;
+  border: none;
+  padding: 12px 30px;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn-cargar:hover {
+  background-color: #c73232;
+}
+
+.form-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.olvide-contrasena {
+  font-size: 14px;
+  color: #d94141;
+  text-decoration: none;
+  margin-left: 15px;
+}
+
+.olvide-contrasena:hover {
+  text-decoration: underline;
+}
